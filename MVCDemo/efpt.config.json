@@ -1,0 +1,99 @@
+﻿{
+   "CodeGenerationMode": 6,
+   "ContextClassName": "SmartClinicContext",
+   "ContextNamespace": null,
+   "FilterSchemas": false,
+   "IncludeConnectionString": true,
+   "IrregularWords": null,
+   "MinimumProductVersion": "2.6.1845",
+   "ModelNamespace": null,
+   "OutputContextPath": null,
+   "OutputPath": "Models",
+   "PluralRules": null,
+   "PreserveCasingWithRegex": true,
+   "ProjectRootNamespace": "MVCDemo",
+   "Schemas": null,
+   "SelectedHandlebarsLanguage": 2,
+   "SelectedToBeGenerated": 0,
+   "SingularRules": null,
+   "T4TemplatePath": null,
+   "Tables": [
+      {
+         "Name": "[dbo].[lkp_Categories]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[lkp_Diseases]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[lkp_DiteSystems]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[lkp_Doctors]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[lkp_Employees]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[lkp_Medicines]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[lkp_Patients]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[lkp_Specialists]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[lkp_Stores]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[lkp_Surgeries]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[lkp_Users]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[tlb_MedicineInStores]",
+         "ObjectType": 0
+      }
+   ],
+   "UiHint": null,
+   "UncountableWords": null,
+   "UseAsyncStoredProcedureCalls": true,
+   "UseBoolPropertiesWithoutDefaultSql": false,
+   "UseDatabaseNames": true,
+   "UseDatabaseNamesForRoutines": true,
+   "UseDateOnlyTimeOnly": true,
+   "UseDbContextSplitting": false,
+   "UseDecimalDataAnnotationForSprocResult": true,
+   "UseFluentApiOnly": false,
+   "UseHandleBars": false,
+   "UseHierarchyId": false,
+   "UseInflector": true,
+   "UseInternalAccessModifiersForSprocsAndFunctions": false,
+   "UseLegacyPluralizer": false,
+   "UseManyToManyEntity": false,
+   "UseMaxSizeForStringInputParameters": false,
+   "UseNoDefaultConstructor": false,
+   "UseNoNavigations": false,
+   "UseNoObjectFilter": false,
+   "UseNodaTime": false,
+   "UseNullableReferences": false,
+   "UsePrefixNavigationNaming": false,
+   "UseSchemaFolders": false,
+   "UseSchemaNamespaces": false,
+   "UseSpatial": false,
+   "UseT4": false,
+   "UseT4Split": false,
+   "UseTypedTvpParameters": true
+}

@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Day1Demo/Day1Demo.csproj" />
+  <Project Path="MVCDemo/MVCDemo.csproj" />
+  <Project Path="WebAPIDay1Demo/WebAPIDay1Demo.csproj" />
+</Solution>
