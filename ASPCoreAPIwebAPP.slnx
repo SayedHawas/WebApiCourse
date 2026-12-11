@@ -1,5 +1,6 @@
 <Solution>
   <Project Path="Day1Demo/Day1Demo.csproj" />
+  <Project Path="Day2GenericClassDemo/Day2GenericClassDemo.csproj" Id="7e61650a-997f-4ae0-8603-2cb42823c790" />
   <Project Path="MVCDemo/MVCDemo.csproj" />
   <Project Path="WebAPIDay1Demo/WebAPIDay1Demo.csproj" />
 </Solution>
